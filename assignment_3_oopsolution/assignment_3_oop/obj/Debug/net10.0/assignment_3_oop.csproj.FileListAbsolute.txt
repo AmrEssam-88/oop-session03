@@ -1,0 +1,15 @@
+D:\courses\route course back-end.Net\assignments\assignment_OOP\assignment_3_OOP\assignment_3_oopsolution\assignment_3_oop\bin\Debug\net10.0\assignment_3_oop.exe
+D:\courses\route course back-end.Net\assignments\assignment_OOP\assignment_3_OOP\assignment_3_oopsolution\assignment_3_oop\bin\Debug\net10.0\assignment_3_oop.deps.json
+D:\courses\route course back-end.Net\assignments\assignment_OOP\assignment_3_OOP\assignment_3_oopsolution\assignment_3_oop\bin\Debug\net10.0\assignment_3_oop.runtimeconfig.json
+D:\courses\route course back-end.Net\assignments\assignment_OOP\assignment_3_OOP\assignment_3_oopsolution\assignment_3_oop\bin\Debug\net10.0\assignment_3_oop.dll
+D:\courses\route course back-end.Net\assignments\assignment_OOP\assignment_3_OOP\assignment_3_oopsolution\assignment_3_oop\bin\Debug\net10.0\assignment_3_oop.pdb
+D:\courses\route course back-end.Net\assignments\assignment_OOP\assignment_3_OOP\assignment_3_oopsolution\assignment_3_oop\obj\Debug\net10.0\assignment_3_oop.GeneratedMSBuildEditorConfig.editorconfig
+D:\courses\route course back-end.Net\assignments\assignment_OOP\assignment_3_OOP\assignment_3_oopsolution\assignment_3_oop\obj\Debug\net10.0\assignment_3_oop.AssemblyInfoInputs.cache
+D:\courses\route course back-end.Net\assignments\assignment_OOP\assignment_3_OOP\assignment_3_oopsolution\assignment_3_oop\obj\Debug\net10.0\assignment_3_oop.AssemblyInfo.cs
+D:\courses\route course back-end.Net\assignments\assignment_OOP\assignment_3_OOP\assignment_3_oopsolution\assignment_3_oop\obj\Debug\net10.0\assignment_3_oop.csproj.CoreCompileInputs.cache
+D:\courses\route course back-end.Net\assignments\assignment_OOP\assignment_3_OOP\assignment_3_oopsolution\assignment_3_oop\obj\Debug\net10.0\assignment_3_oop.dll
+D:\courses\route course back-end.Net\assignments\assignment_OOP\assignment_3_OOP\assignment_3_oopsolution\assignment_3_oop\obj\Debug\net10.0\refint\assignment_3_oop.dll
+D:\courses\route course back-end.Net\assignments\assignment_OOP\assignment_3_OOP\assignment_3_oopsolution\assignment_3_oop\obj\Debug\net10.0\assignment_3_oop.pdb
+D:\courses\route course back-end.Net\assignments\assignment_OOP\assignment_3_OOP\assignment_3_oopsolution\assignment_3_oop\obj\Debug\net10.0\assignment_3_oop.genruntimeconfig.cache
+D:\courses\route course back-end.Net\assignments\assignment_OOP\assignment_3_OOP\assignment_3_oopsolution\assignment_3_oop\obj\Debug\net10.0\ref\assignment_3_oop.dll
+D:\courses\route course back-end.Net\assignments\assignment_OOP\assignment_3_OOP\assignment_3_oopsolution\assignment_3_oop\obj\Debug\net10.0\assignme.22CB6D4C.Up2Date
